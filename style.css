@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{font-family:Arial,Helvetica,sans-serif;color:#24242b;background:#fff}
+html,body{margin:0;min-height:100%;background:#fff}
+body{min-height:100vh}
+.loader_bg{
+  position:fixed;
+  inset:0;
+  z-index:999999;
+  background:#fff;
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  opacity:1;
+  visibility:visible;
+  transition:opacity .55s ease,visibility .55s ease;
+}
+.loader_bg.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader{
+  border:0 solid transparent;
+  border-radius:50%;
+  width:30px;
+  height:30px;
+  position:relative;
+}
+.loader:before,.loader:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  border:1px solid transparent;
+}
+.loader:before{border-top-color:#e7a49c;border-right-color:#e7a49c;animation:spin .9s linear infinite}
+.loader:after{inset:5px;border-bottom-color:#efc8c1;border-left-color:#efc8c1;animation:spin .65s linear infinite reverse}
+.loading-label{margin-top:10px;color:#b6b2b2;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.site-header{height:52px;max-width:1100px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
+.brand{font-size:13px;font-weight:700;letter-spacing:.04em;color:#24242b;text-decoration:none}
+nav{display:flex;gap:19px}
+nav a{font-size:9px;color:#555;text-decoration:none}
+nav a:hover{color:#d26f61}
+main{max-width:1100px;margin:auto}
+.hero{min-height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:50px 25px}
+.eyebrow{font-size:9px;letter-spacing:.18em;color:#c17c70;font-weight:700}
+h1{font-size:clamp(23px,4vw,38px);letter-spacing:-.04em;margin:12px 0;color:#25232b}
+.intro{max-width:470px;color:#777;font-size:12px;line-height:1.8}
+button{margin-top:15px;border:0;border-radius:4px;background:#25232b;color:white;padding:11px 18px;font-size:10px;cursor:pointer}
+button:hover{background:#c17c70}
+.content{max-width:600px;margin:0 auto;padding:35px 25px 70px;text-align:center;border-top:1px solid #eee}
+.content h2{font-size:18px}.content p{font-size:11px;line-height:1.8;color:#777}
+footer{text-align:center;border-top:1px solid #eee;padding:17px;color:#999;font-size:9px}
+@media(max-width:520px){.site-header{padding:0 14px}nav{gap:9px}nav a{font-size:8px}.brand{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

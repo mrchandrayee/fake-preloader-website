@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Fake Pre-loader Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Full-screen fake preloader overlay -->
+  <div class="loader_bg" id="loaderBg" aria-label="Loading page" role="status">
+    <div class="loader" aria-hidden="true"></div>
+    <span class="loading-label">Loading...</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#">coding stella</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO THE DEMO WEBSITE</p>
+      <h1>Follow Coding Stella For More</h1>
+      <p class="intro">A simple website page hidden behind a fake pre-loader overlay. The loader automatically fades away after a short delay.</p>
+      <button id="replayLoader" type="button">Replay pre-loader</button>
+    </section>
+    <section class="content" id="about">
+      <h2>About this demo</h2>
+      <p>This page demonstrates a full-screen white loading layer with a small circular CSS spinner. The page content is already available underneath the overlay.</p>
+    </section>
+  </main>
+  <footer id="contact">© 2026 Coding Stella · Fake pre-loader demonstration</footer>
+  <script src="script.js"></script>
+</body>
+</html>
